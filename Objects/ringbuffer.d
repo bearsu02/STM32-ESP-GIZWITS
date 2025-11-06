@@ -1,0 +1,9 @@
+.\objects\ringbuffer.o: ..\FirstPrj\BSP\Sdk\ringbuffer.c
+.\objects\ringbuffer.o: ..\FirstPrj\BSP\Sdk\ringBuffer.h
+.\objects\ringbuffer.o: D:\SOFETER\KEIL\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\ringbuffer.o: D:\SOFETER\KEIL\ARM\ARMCC\Bin\..\include\stdio.h
+.\objects\ringbuffer.o: D:\SOFETER\KEIL\ARM\ARMCC\Bin\..\include\stdlib.h
+.\objects\ringbuffer.o: D:\SOFETER\KEIL\ARM\ARMCC\Bin\..\include\string.h
+.\objects\ringbuffer.o: ..\FirstPrj\BSP\Sdk\common.h
+.\objects\ringbuffer.o: D:\SOFETER\KEIL\ARM\ARMCC\Bin\..\include\stdbool.h
+.\objects\ringbuffer.o: D:\SOFETER\KEIL\ARM\ARMCC\Bin\..\include\ctype.h

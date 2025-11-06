@@ -1,0 +1,9 @@
+.\objects\datapointtools.o: ..\FirstPrj\BSP\Sdk\dataPointTools.c
+.\objects\datapointtools.o: ..\FirstPrj\BSP\Sdk\dataPointTools.h
+.\objects\datapointtools.o: D:\SOFETER\KEIL\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\datapointtools.o: D:\SOFETER\KEIL\ARM\ARMCC\Bin\..\include\stdio.h
+.\objects\datapointtools.o: D:\SOFETER\KEIL\ARM\ARMCC\Bin\..\include\stdlib.h
+.\objects\datapointtools.o: D:\SOFETER\KEIL\ARM\ARMCC\Bin\..\include\string.h
+.\objects\datapointtools.o: ..\FirstPrj\BSP\Sdk\common.h
+.\objects\datapointtools.o: D:\SOFETER\KEIL\ARM\ARMCC\Bin\..\include\stdbool.h
+.\objects\datapointtools.o: D:\SOFETER\KEIL\ARM\ARMCC\Bin\..\include\ctype.h

@@ -1,0 +1,13 @@
+.\objects\gizwits_protocol.o: ..\FirstPrj\BSP\Sdk\gizwits_protocol.c
+.\objects\gizwits_protocol.o: ..\FirstPrj\BSP\Sdk\ringBuffer.h
+.\objects\gizwits_protocol.o: D:\SOFETER\KEIL\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\gizwits_protocol.o: D:\SOFETER\KEIL\ARM\ARMCC\Bin\..\include\stdio.h
+.\objects\gizwits_protocol.o: D:\SOFETER\KEIL\ARM\ARMCC\Bin\..\include\stdlib.h
+.\objects\gizwits_protocol.o: D:\SOFETER\KEIL\ARM\ARMCC\Bin\..\include\string.h
+.\objects\gizwits_protocol.o: ..\FirstPrj\BSP\Sdk\gizwits_product.h
+.\objects\gizwits_protocol.o: ..\FirstPrj\BSP\Sdk\gizwits_protocol.h
+.\objects\gizwits_protocol.o: D:\SOFETER\KEIL\ARM\ARMCC\Bin\..\include\stdbool.h
+.\objects\gizwits_protocol.o: ..\FirstPrj\BSP\Sdk\common.h
+.\objects\gizwits_protocol.o: D:\SOFETER\KEIL\ARM\ARMCC\Bin\..\include\ctype.h
+.\objects\gizwits_protocol.o: ..\FirstPrj\BSP\Sdk\dataPointTools.h
+.\objects\gizwits_protocol.o: .\BSP\Hardware\led.h
